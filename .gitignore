@@ -82,6 +82,24 @@ target/
 profile_default/
 ipython_config.py
 
+
+# MLflow
+mlruns/
+artifacts/
+mlflow.db
+
+# Data files
+*.pkl
+*.parquet
+*.csv
+
+# Project-specific folders
+data/
+output/
+taxi_data/
+
+
+./2-experiment-tracking/models/
 # pyenv
 #   For a library or package, you might want to ignore these files since the code is
 #   intended to run in multiple environments; otherwise, check them in:
